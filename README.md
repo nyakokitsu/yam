@@ -99,11 +99,14 @@ curl -fsSL https://hackalice.me/install.sh | sh -s -- --uninstall
 
 ## Использование
 
+> [!NOTE]
+> Официальный реестр перенесён на `yam.tryshyzov.ru` и сейчас находится в процессе восстановления: сервер уже отдаёт подписанный индекс, а пакеты из старого реестра ещё возвращаются.
+>
+> Если реестр `official` был добавлен ранее, выполните команду ниже один раз — она заменит сохранённый адрес и публичный ключ (обновление самого `yam` старые настройки автоматически не переключит).
 
-### repo.yse.wtf временно не работает
 ```sh
-yam registry add official https://repo.yse.wtf/v2 \
-  --key ed25519:5Rz8F47uftWVU5kLgWYhprkEZ4rpP2kecUge/a7KQas=
+yam registry add official https://yam.tryshyzov.ru/v2 \
+  --key ed25519:N0avcMrZi6t7na/jxeBjqmcOwYHKjalq80iNxdXLuxQ=
 
 yam registry list
 yam install yam/luna

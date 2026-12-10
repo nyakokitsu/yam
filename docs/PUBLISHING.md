@@ -8,7 +8,7 @@
 
 - Git и Rust (`cargo`) на ПК;
 - исходники YAM;
-- namespace и publish token в [YAM Registry](https://repo.yse.wtf/);
+- namespace и publish token в [YAM Registry](https://yam.tryshyzov.ru/) (реестр в процессе восстановления);
 - скачанный при создании namespace Ed25519 private key в формате PEM PKCS#8;
 - собранные файлы для нужной платформы.
 
@@ -36,7 +36,7 @@ yam-publish check --source ../my-player
 
 ## 1. Создайте namespace и token
 
-1. Откройте [repo.yse.wtf](https://repo.yse.wtf/), войдите через GitHub.
+1. Откройте [yam.tryshyzov.ru](https://yam.tryshyzov.ru/), войдите через GitHub.
 2. В **Профиль → Новый namespace** выберите имя, например `alice`.
 3. Нажмите **Создать ключ** и обязательно скачайте private key. Его нельзя
    восстановить; registry получает только public key.
@@ -183,6 +183,7 @@ yam-publish release  # check + pack всех target + publish
 yam-publish status   # состояние заявки, --watch для живого слежения
 ```
 
+По умолчанию публикация идёт на `https://yam.tryshyzov.ru/api/v2/upload`.
 Для другого сервера публикации укажите endpoint явно:
 
 ```sh

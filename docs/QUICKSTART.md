@@ -44,9 +44,12 @@ curl -fsSL https://hackalice.me/install.sh | sh -s -- --platform yandexmini_2
 Каталог содержит список пакетов и его публичный ключ. Ключ не является
 паролем: он нужен YAM, чтобы проверить подпись индексов.
 
+> [!NOTE]
+> Реестр `yam.tryshyzov.ru` сейчас находится в процессе восстановления: сервер уже отдаёт подписанный индекс, а пакеты из старого реестра ещё возвращаются. Если реестр `official` был настроен ранее, выполните команду ниже один раз — она заменит сохранённый адрес и публичный ключ.
+
 ```sh
-yam registry add official https://repo.yse.wtf/v2 \
-  --key ed25519:5Rz8F47uftWVU5kLgWYhprkEZ4rpP2kecUge/a7KQas=
+yam registry add official https://yam.tryshyzov.ru/v2 \
+  --key ed25519:N0avcMrZi6t7na/jxeBjqmcOwYHKjalq80iNxdXLuxQ=
 yam registry list
 ```
 

@@ -6,7 +6,7 @@ TARGET=${1:?"Usage: $0 <target> [source-dir] [artifact-path]"}
 SOURCE=${2:-.}
 ARTIFACT=${3:-"$SOURCE/dist/package-$TARGET.yampkg"}
 
-: "${YAM_PUBLISH_TOKEN:?Set the publish token from https://repo.yse.wtf first}"
+: "${YAM_PUBLISH_TOKEN:?Set the publish token from https://yam.tryshyzov.ru first}"
 : "${YAM_AUTHOR_KEY_FILE:?Set path to the downloaded Ed25519 PEM private key}"
 
 mkdir -p "$(dirname "$ARTIFACT")"

@@ -6,7 +6,7 @@ use reqwest::blocking::Client;
 use serde_json::Value;
 use std::time::{Duration, Instant};
 
-pub const DEFAULT_UPLOAD_URL: &str = "https://repo.yse.wtf/api/v2/upload";
+pub const DEFAULT_UPLOAD_URL: &str = "https://yam.tryshyzov.ru/api/v2/upload";
 
 /// Metadata that identifies one artifact in one upload.
 pub struct Publication<'a> {
@@ -517,8 +517,8 @@ mod tests {
     #[test]
     fn api_base_is_derived_from_the_upload_endpoint() {
         assert_eq!(
-            api_base("https://repo.yse.wtf/api/v2/upload").unwrap(),
-            "https://repo.yse.wtf/api/v2"
+            api_base("https://yam.tryshyzov.ru/api/v2/upload").unwrap(),
+            "https://yam.tryshyzov.ru/api/v2"
         );
         assert_eq!(
             api_base("https://registry.example/api/v2/upload/").unwrap(),

@@ -29,7 +29,7 @@ use walkdir::WalkDir;
 /// A private key or a token assignment is short; skipping a larger opaque
 /// binary keeps `check` from reading a whole disk image.
 const MAX_SECRET_SCAN_BYTES: u64 = 4 * 1024 * 1024;
-/// `description` becomes the catalogue summary on repo.yse.wtf.
+/// `description` becomes the catalogue summary on yam.tryshyzov.ru.
 const MAX_DESCRIPTION_CHARS: usize = 500;
 
 #[derive(Debug, Clone, PartialEq, Eq, PartialOrd, Ord)]
