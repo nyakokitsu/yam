@@ -103,7 +103,7 @@ curl -fsSL https://hackalice.me/install.sh | sh -s -- --uninstall
 ### repo.yse.wtf временно не работает
 ```sh
 yam registry add official https://repo.yse.wtf/v2 \
-  --key ed25519:5Rz8F47uftWVU5kLgWYhprkEZ4rpP2kecUge/a7KQas=
+  --key ed25519:CLqsMHvTETvEzcEWE5yeJ071og4A20bike7OJFV/W2w=
 
 yam registry list
 yam install yam/luna
